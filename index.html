@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d12">
+  <meta name="description" content="Mehmet Kenger - IT Monitoring, Observability, Linux and Infrastructure Engineering.">
+  <title>Mehmet Kenger | IT Monitoring Advisor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="background-grid"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#">
+      <span class="brand-mark">3Q</span>
+      <span>3QU1N0X3<span class="accent">.DEV</span></span>
+    </a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="top-status"><span class="pulse"></span> SYSTEM ONLINE</div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="terminal-icon">~/</span> IT MONITORING & OBSERVABILITY</div>
+        <h1> Mehmet<br><span class="gradient-text">Kenger.</span></h1>
+        <h2>IT Monitoring Advisor</h2>
+        <p class="hero-description">
+          Exploring infrastructure, monitoring ecosystems and automation.
+          Building reliable systems through observability and continuous learning.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">Explore projects <span>↗</span></a>
+          <a class="btn btn-secondary" href="https://github.com/3qu1n0x3" target="_blank" rel="noopener">GitHub profile</a>
+        </div>
+        <div class="hero-meta">
+          <span><span class="pulse"></span> Available for technical discussions</span>
+          <span>Based in Türkiye</span>
+        </div>
+      </div>
+
+      <div class="terminal-window">
+        <div class="terminal-head">
+          <div class="window-dots"><i></i><i></i><i></i></div>
+          <span>equinoxe@portfolio: ~</span>
+          <span class="terminal-menu">•••</span>
+        </div>
+        <div class="terminal-body">
+          <div><span class="prompt">➜</span> <span class="command">whoami</span></div>
+          <div class="terminal-output">Mehmet Kenger</div>
+          <div><span class="prompt">➜</span> <span class="command">cat role.txt</span></div>
+          <div class="terminal-output">IT Monitoring Advisor</div>
+          <div><span class="prompt">➜</span> <span class="command">ls expertise/</span></div>
+          <div class="terminal-output">monitoring/ observability/ linux/ cloud/</div>
+          <div><span class="prompt">➜</span> <span class="command">echo $FOCUS</span></div>
+          <div class="terminal-output accent">Automation • Infrastructure • Reliability</div>
+          <div class="terminal-input">
+            <span class="prompt">➜</span>
+            <span id="typing"></span><span class="cursor"></span>
+          </div>
+        </div>
+        <div class="terminal-footer">
+          <span><span class="pulse"></span> SESSION ACTIVE</span>
+          <span>UTF-8</span>
+          <span>zsh</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="metrics section-wrap">
+      <div class="metric-card">
+        <span class="metric-label">PRIMARY DOMAIN</span>
+        <strong>Monitoring</strong>
+        <span class="metric-detail">Infrastructure visibility</span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-label">FOCUS AREA</span>
+        <strong>Observability</strong>
+        <span class="metric-detail">Metrics · Logs · Traces</span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-label">ENVIRONMENT</span>
+        <strong>Hybrid IT</strong>
+        <span class="metric-detail">On-premise · Cloud</span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-label">LOCAL TIME</span>
+        <strong id="clock">--:--:--</strong>
+        <span class="metric-detail" id="date">Loading date...</span>
+      </div>
+    </section>
+
+    <section class="content-section section-wrap" id="about">
+      <div class="section-heading">
+        <span class="section-index">01 / ABOUT</span>
+        <h2>Understanding systems.<br><span class="muted">Improving visibility.</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm an IT Monitoring Advisor interested in infrastructure monitoring,
+            observability and operational reliability.
+          </p>
+          <p>
+            My focus is understanding complex IT environments, improving monitoring
+            strategies, analyzing alerts and exploring automation opportunities.
+          </p>
+          <p>
+            I continuously develop my skills across Linux, cloud technologies,
+            scripting and modern monitoring platforms.
+          </p>
+        </div>
+        <div class="about-note">
+          <span class="note-label">// CURRENT MINDSET</span>
+          <p>Visibility first.<br>Understand the signal.<br>Act on the insight.</p>
+          <span class="note-signature">— equinoxe</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section section-wrap" id="expertise">
+      <div class="section-heading">
+        <span class="section-index">02 / EXPERTISE</span>
+        <h2>Technical <span class="muted">landscape.</span></h2>
+      </div>
+      <div class="expertise-grid">
+        <article class="expertise-card">
+          <div class="card-icon">⌁</div>
+          <h3>Monitoring</h3>
+          <p>Infrastructure monitoring, alert management, event correlation and operational visibility.</p>
+          <div class="tags"><span>OpManager</span><span>BMC</span><span>Zabbix</span></div>
+        </article>
+        <article class="expertise-card">
+          <div class="card-icon">◉</div>
+          <h3>Observability</h3>
+          <p>Understanding system behavior through metrics, logs, traces and root cause analysis.</p>
+          <div class="tags"><span>Metrics</span><span>Logs</span><span>RCA</span></div>
+        </article>
+        <article class="expertise-card">
+          <div class="card-icon">⌘</div>
+          <h3>Infrastructure</h3>
+          <p>Operating systems, networking, infrastructure services and system administration.</p>
+          <div class="tags"><span>Linux</span><span>Windows</span><span>Networking</span></div>
+        </article>
+        <article class="expertise-card">
+          <div class="card-icon">☁</div>
+          <h3>Cloud & Automation</h3>
+          <p>Hybrid cloud environments, scripting, API integrations and workflow automation.</p>
+          <div class="tags"><span>AWS</span><span>Azure</span><span>Python</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section section-wrap" id="projects">
+      <div class="section-heading">
+        <span class="section-index">03 / PROJECTS</span>
+        <h2>Selected <span class="muted">work.</span></h2>
+      </div>
+      <div class="project-placeholder">
+        <span class="placeholder-icon">⌁</span>
+        <h3>Building the next layer.</h3>
+        <p>Technical projects, automation experiments and infrastructure labs will appear here.</p>
+        <a href="https://github.com/3qu1n0x3" target="_blank" rel="noopener">Explore GitHub repositories ↗</a>
+      </div>
+    </section>
+
+    <section class="content-section section-wrap" id="contact">
+      <div class="contact-panel">
+        <div>
+          <span class="section-index">04 / CONNECT</span>
+          <h2>Let's exchange<br><span class="gradient-text">technical ideas.</span></h2>
+          <p>Interested in monitoring, infrastructure or automation? Find me online.</p>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/3qu1n0x3" target="_blank" rel="noopener">GitHub <span>↗</span></a>
+          <a href="https://linkedin.com/in/3qu1n0x3" target="_blank" rel="noopener">LinkedIn <span>↗</span></a>
+          <a href="https://medium.com/@3qu1n0x3" target="_blank" rel="noopener">Medium <span>↗</span></a>
+          <a href="https://mastodon.social/@3quinox3" target="_blank" rel="me noopener">Mastodon <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer section-wrap">
+    <span>© <span id="year"></span> Mehmet Kenger · 3QU1N0X3</span>
+    <span>Designed around curiosity <span class="accent">✳</span></span>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
