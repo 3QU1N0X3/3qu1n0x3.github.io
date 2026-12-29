@@ -100,9 +100,12 @@ function renderProject(repo, target) {
 }
 
 async function loadSelectedProjects() {
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 10000);
+
   try {
     const response = await fetch("https://api.github.com/users/3qu1n0x3/repos?per_page=100&sort=updated", {
-      headers: { Accept: "application/vnd.github+json" }
+      signal: controller.signal
     });
     if (!response.ok) throw new Error(`GitHub returned ${response.status}`);
 
@@ -121,7 +124,7 @@ async function loadSelectedProjects() {
     grid.className = "project-grid";
     selected.forEach((repo) => renderProject(repo, grid));
     projectList.appendChild(grid);
-  } catch (error) {
+  } catch {
     projectStatus.textContent = "Selected repositories could not be loaded right now. Visit the GitHub profile to browse projects.";
     const link = document.createElement("a");
     link.className = "project-link";
@@ -130,6 +133,8 @@ async function loadSelectedProjects() {
     link.rel = "noopener noreferrer";
     link.textContent = "Explore GitHub repositories ↗";
     projectList.appendChild(link);
+  } finally {
+    clearTimeout(timeout);
   }
 }
 
